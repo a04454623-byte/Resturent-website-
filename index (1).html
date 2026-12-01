@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saffron &amp; Ember | Modern South Asian Grill</title>
+  <meta name="description" content="Saffron & Ember serves modern South Asian grill dishes made with fresh, local ingredients. Book a table today.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=70" media="(max-width: 799px)">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1544025162-d76694265947?w=1800&q=75" media="(min-width: 800px)">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header & Navigation ===== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav__logo">Saffron <span>&amp;</span> Ember</a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span class="nav__bar"></span>
+        <span class="nav__bar"></span>
+        <span class="nav__bar"></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#menu" class="nav__link">Menu</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li><a href="#contact" class="btn btn--primary nav__cta">Book a Table</a></li>
+      </ul>
+    </nav>
+    <div class="nav__backdrop" id="navBackdrop" hidden></div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <p class="hero__eyebrow">Since 2015 · Lahore</p>
+        <h1 class="hero__title" id="hero-title">Fire-kissed flavours,<br>made with love.</h1>
+        <p class="hero__text">Modern South Asian grill dishes cooked over charcoal with fresh spices and seasonal ingredients.</p>
+        <div class="hero__actions">
+          <a href="#menu" class="btn btn--primary">View Menu</a>
+          <a href="#contact" class="btn btn--outline">Reserve a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Menu ===== -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Our Menu</p>
+          <h2 class="section__title" id="menu-title">Chef's Favourites</h2>
+        </header>
+
+        <div class="menu__filters" role="group" aria-label="Filter menu by category">
+          <button class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="starters" aria-pressed="false">Starters</button>
+          <button class="filter-btn" data-filter="mains" aria-pressed="false">Mains</button>
+          <button class="filter-btn" data-filter="desserts" aria-pressed="false">Desserts</button>
+        </div>
+
+        <!-- Cards are rendered by script.js from the menuItems array -->
+        <ul class="menu__grid" id="menuGrid" aria-live="polite"></ul>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <img class="about__img" src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=900&q=75" alt="Our head chef plating a dish in the kitchen" loading="lazy" width="900" height="1100">
+        <div class="about__text">
+          <p class="section__eyebrow">Our Story</p>
+          <h2 class="section__title" id="about-title">A family kitchen with a modern flame</h2>
+          <p>Saffron &amp; Ember began with a grandmother's spice box and a small charcoal grill. Today, Chef Ayesha Malik blends those family recipes with modern technique.</p>
+          <p>Every dish is cooked to order using local produce, hand-ground spices and slow-burning charcoal.</p>
+          <ul class="about__stats">
+            <li><strong>10+</strong><span>Years serving</span></li>
+            <li><strong>40</strong><span>Signature dishes</span></li>
+            <li><strong>4.9★</strong><span>Guest rating</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <p class="section__eyebrow">Visit Us</p>
+          <h2 class="section__title" id="contact-title">Book a table</h2>
+          <address>
+            <p><strong>Address:</strong> 21 MM Alam Road, Gulberg III, Lahore</p>
+            <p><strong>Phone:</strong> <a href="tel:+924200000000">+92 42 0000 0000</a></p>
+            <p><strong>Email:</strong> <a href="mailto:hello@saffronember.com">hello@saffronember.com</a></p>
+          </address>
+          <h3>Opening hours</h3>
+          <ul class="hours">
+            <li><span>Mon – Thu</span><span>12:00 – 23:00</span></li>
+            <li><span>Fri – Sun</span><span>12:00 – 00:30</span></li>
+          </ul>
+          <p class="status" id="openStatus"></p>
+        </div>
+
+        <form class="form" id="contactForm" novalidate>
+          <div class="form__field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error" required>
+            <p class="form__error" id="name-error" aria-live="polite"></p>
+          </div>
+          <div class="form__field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error" required>
+            <p class="form__error" id="email-error" aria-live="polite"></p>
+          </div>
+          <div class="form__row">
+            <div class="form__field">
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date" aria-describedby="date-error" required>
+              <p class="form__error" id="date-error" aria-live="polite"></p>
+            </div>
+            <div class="form__field">
+              <label for="guests">Guests</label>
+              <select id="guests" name="guests">
+                <option>1</option><option selected>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form__field">
+            <label for="message">Message <span class="optional">(optional)</span></label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Reservation</button>
+          <p class="form__success" id="formSuccess" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#home" class="nav__logo">Saffron <span>&amp;</span> Ember</a>
+        <p>Fire-kissed South Asian flavours in the heart of Lahore.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Follow us</h3>
+        <ul>
+          <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram <span class="visually-hidden">(opens in new tab)</span></a></li>
+          <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook <span class="visually-hidden">(opens in new tab)</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__copy">&copy; <span id="year"></span> Saffron &amp; Ember. All rights reserved.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
